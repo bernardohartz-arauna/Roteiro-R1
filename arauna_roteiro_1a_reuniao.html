@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Araúna — Roteiro 1ª Reunião</title>
+<style>
+:root{--ag:#121c0e;--amg:#13291c;--jac:#382b1d;--lg:#74d350;--wh:#f0f0ec;--mu:#8a9e82;--mu2:#4a5e44;--b1:rgba(116,211,80,0.10);--b2:rgba(116,211,80,0.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;background:var(--ag);color:var(--wh);font-size:14px;line-height:1.6}
+.hdr{position:sticky;top:0;z-index:100;background:var(--amg);border-bottom:1px solid var(--b1);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:60px}
+.hdr img{height:28px;display:block}
+.hdr-right{display:flex;align-items:center;gap:1.5rem}
+.prog-wrap{display:flex;align-items:center;gap:10px}
+.prog-label{font-size:11px;color:var(--mu);white-space:nowrap}
+.prog-outer{width:110px;height:2px;background:var(--jac);border-radius:2px}
+.prog-inner{height:2px;background:var(--lg);border-radius:2px;transition:width .4s;width:0%}
+.hdr-badge{font-size:10px;color:var(--mu);border:1px solid var(--b1);border-radius:4px;padding:3px 9px}
+.page{max-width:860px;margin:0 auto;padding:2rem 1.5rem 5rem}
+.nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.75rem}
+.nav button{font-size:11px;padding:4px 12px;border-radius:20px;border:1px solid var(--b1);color:var(--mu);cursor:pointer;background:transparent;font-family:inherit}
+.nav button:hover{border-color:var(--lg);color:var(--lg)}
+.intro{border:1px solid var(--b1);border-left:3px solid var(--lg);background:var(--amg);border-radius:8px;padding:1rem 1.25rem;margin-bottom:1.75rem;font-size:13px;color:var(--mu);line-height:1.7}
+.intro strong{color:var(--lg);font-weight:500}
+.block{margin-bottom:1.5rem;border:1px solid var(--b1);border-radius:12px;overflow:hidden}
+.bh{padding:.7rem 1.1rem;background:var(--amg);border-bottom:1px solid var(--b1);display:flex;align-items:center;gap:10px}
+.tag{font-size:9px;font-weight:700;letter-spacing:1px;padding:3px 9px;border-radius:4px;text-transform:uppercase;white-space:nowrap}
+.t0{background:rgba(116,211,80,.12);color:var(--lg);border:1px solid rgba(116,211,80,.25)}
+.t1{background:rgba(116,211,80,.08);color:#8de068;border:1px solid rgba(141,224,104,.2)}
+.t2{background:rgba(107,83,68,.4);color:#c8a882;border:1px solid rgba(200,168,130,.25)}
+.t3{background:rgba(56,43,29,.8);color:#b08060;border:1px solid rgba(176,128,96,.25)}
+.t4{background:rgba(19,41,28,.9);color:#74d350;border:1px solid rgba(116,211,80,.3)}
+.t5{background:rgba(116,211,80,.15);color:#a0e880;border:1px solid rgba(160,232,128,.3)}
+.bt{font-size:13px;font-weight:500;color:var(--wh);flex:1}
+.tm{font-size:11px;color:var(--mu2)}
+.bb{padding:1.1rem 1.25rem;display:flex;flex-direction:column;gap:1.1rem;background:rgba(18,28,14,.6)}
+.qi{display:flex;flex-direction:column;gap:6px}
+.ql{font-size:10px;font-weight:600;color:var(--mu2);text-transform:uppercase;letter-spacing:.8px}
+.qs{background:var(--amg);border-left:3px solid var(--lg);border-radius:0 6px 6px 0;padding:10px 14px;font-size:13px;line-height:1.75;color:#d4e8cc;font-style:italic}
+.qt{font-size:11px;color:var(--mu);line-height:1.55}
+.tn{font-size:12px;color:var(--mu);background:var(--amg);border-radius:6px;padding:8px 13px;border-left:2px solid var(--mu2);font-style:italic}
+textarea,input[type=text],select{width:100%;font-family:inherit;font-size:13px;color:var(--wh);background:var(--amg);border:1px solid var(--b1);border-radius:6px;padding:9px 11px;resize:vertical;line-height:1.5;transition:border-color .15s;-webkit-appearance:none}
+textarea{min-height:54px}
+textarea:focus,input:focus,select:focus{outline:none;border-color:var(--lg)}
+select option{background:var(--amg)}
+::placeholder{color:var(--mu2)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.r2{grid-template-columns:1fr}}
+.pr{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-size:12px;padding:5px 13px;border-radius:20px;cursor:pointer;border:1px solid var(--b2);color:var(--mu);background:var(--amg);user-select:none;transition:all .15s;-webkit-tap-highlight-color:transparent}
+.pill:hover{border-color:var(--lg);color:var(--lg)}
+.pill.on{background:rgba(116,211,80,.18);color:var(--lg);border-color:var(--lg);font-weight:500}
+.ci{display:flex;align-items:flex-start;gap:10px;padding:7px 0;border-bottom:1px solid var(--b1)}
+.ci:last-child{border:none}
+.ci input[type=checkbox]{margin-top:2px;flex-shrink:0;width:15px;height:15px;accent-color:var(--lg);cursor:pointer}
+.ci label{font-size:13px;color:#c0d8b8;cursor:pointer;line-height:1.5}
+.ci input:checked+label{color:var(--mu2);text-decoration:line-through}
+.divhr{height:1px;background:var(--b1);margin:.25rem 0}
+.btn-gen{width:100%;padding:1rem;background:var(--lg);color:var(--ag);border:none;border-radius:8px;font-size:14px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;margin-top:.5rem;font-family:inherit}
+.btn-gen:hover{background:#8de068}
+.out{display:none;border:1px solid var(--b2);border-radius:10px;padding:1.5rem;background:var(--amg);white-space:pre-wrap;font-size:12px;line-height:1.95;color:#b8d0b0;margin-top:.75rem;font-family:"SF Mono","Fira Code","Courier New",monospace}
+.oa{display:none;gap:10px;margin-top:.75rem}
+.ba{flex:1;padding:.7rem;border:1px solid var(--b2);border-radius:6px;background:transparent;font-size:13px;cursor:pointer;color:var(--wh);display:flex;align-items:center;justify-content:center;gap:6px;font-family:inherit}
+.ba:hover{background:var(--amg);border-color:var(--lg);color:var(--lg)}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <img src="data:image/png;base64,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" alt="Araúna | BTG Pactual">
+  <div class="hdr-right">
+    <div class="prog-wrap">
+      <span class="prog-label" id="pct-lbl">0% preenchido</span>
+      <div class="prog-outer"><div class="prog-inner" id="prog"></div></div>
+    </div>
+    <span class="hdr-badge">Roteiro · 1ª Reunião</span>
+  </div>
+</header>
+<div class="page">
+<div class="intro"><strong>Como usar:</strong> abra em tela secundária ou tablet. As perguntas em itálico podem ser lidas diretamente ao cliente. Preencha conforme a conversa avança e gere o relatório ao final.</div>
+<nav class="nav">
+  <button onclick="s('b0')">Abertura</button>
+  <button onclick="s('b1')">S — Situação</button>
+  <button onclick="s('b2')">P — Problema</button>
+  <button onclick="s('b3')">I — Implicação</button>
+  <button onclick="s('b4')">N — Necessidade</button>
+  <button onclick="s('b5')">Fechamento</button>
+</nav>
+
+<!-- ABERTURA -->
+<div class="block" id="b0">
+  <div class="bh"><span class="tag t0">Abertura</span><span class="bt">Apresentação & posicionamento</span><span class="tm">⏱ ~5 min</span></div>
+  <div class="bb">
+    <div class="r2">
+      <div class="qi"><div class="ql">Nome do cliente</div><input type="text" id="f_nome" placeholder="Nome completo" oninput="p()"></div>
+      <div class="qi"><div class="ql">Data / formato</div><div class="r2" style="gap:6px"><input type="text" id="f_data" placeholder="DD/MM/AAAA" oninput="p()"><select id="f_fmt" onchange="p()"><option value="">—</option><option>Presencial</option><option>Vídeo</option></select></div></div>
+    </div>
+    <div class="qi"><div class="ql">Assessor responsável</div><input type="text" id="f_assessor" placeholder="Seu nome" oninput="p()"></div>
+    <div class="qi">
+      <div class="ql">Abertura — fale isso</div>
+      <div class="qs">"[Nome], obrigado por reservar esse tempo. Deixa eu te falar rapidamente quem somos: a Araúna é um escritório parceiro do BTG Pactual — ganhamos o prêmio de Escritório Revelação no nosso primeiro ano de operação, e o que nos move é entregar um atendimento 360º, onde você tem clareza total do que tem, do porquê tem, e de onde está indo. Dito isso — essa conversa é pra eu entender você, não pra apresentar produto. Posso fazer algumas perguntas?"</div>
+      <div class="ci"><input type="checkbox" id="c1"><label for="c1">Apresentação em menos de 1 minuto — sem pitch de produto</label></div>
+      <div class="ci"><input type="checkbox" id="c2"><label for="c2">Pediu licença para conduzir e confirmou tempo disponível</label></div>
+    </div>
+  </div>
+</div>
+
+<!-- SITUAÇÃO -->
+<div class="block" id="b1">
+  <div class="bh"><span class="tag t1">S — Situação</span><span class="bt">Contexto atual</span><span class="tm">⏱ ~10 min</span></div>
+  <div class="bb">
+    <div class="tn">Transição → "Quero entender de onde você vem antes de falar qualquer coisa sobre como podemos trabalhar juntos."</div>
+    <div class="qi">
+      <div class="ql">1. Profissão e fonte de renda</div>
+      <div class="qs">"Me conta um pouco sobre você — o que você faz profissionalmente? Sua renda vem de salário, empresa própria, dividendos, aluguéis — ou uma combinação disso?"</div>
+      <div class="qt">💡 Entender a natureza da renda define previsibilidade de aporte e exposição a risco empresarial.</div>
+      <textarea id="f_prof" placeholder="Profissão, natureza da renda, regime (CLT, PJ, sócio...)" oninput="p()"></textarea>
+    </div>
+    <div class="qi">
+      <div class="ql">2. Patrimônio e composição</div>
+      <div class="qs">"Para eu ter uma visão completa: se você fosse somar tudo — investimentos, imóveis, participação em empresas — qual seria, em linhas gerais, seu patrimônio total? E desse total, quanto está em ativos financeiros líquidos?"</div>
+      <div class="qt">💡 Uma faixa já resolve. Não force precisão — pode ser aprofundado na próxima reunião.</div>
+      <div class="r2">
+        <textarea id="f_patrim_total" placeholder="Patrimônio total estimado" oninput="p()" style="min-height:42px"></textarea>
+        <textarea id="f_patrim_liq" placeholder="Ativos financeiros líquidos" oninput="p()" style="min-height:42px"></textarea>
+      </div>
+    </div>
+    <div class="qi">
+      <div class="ql">3. Onde estão os recursos hoje</div>
+      <div class="qs">"Esses recursos estão onde hoje — banco, corretora, seguradora, exterior? Você trabalha com mais de uma instituição?"</div>
+      <div class="pr" id="onde"></div>
+      <textarea id="f_onde_obs" placeholder="Instituições, assessor atual, multi custódia..." oninput="p()"></textarea>
+    </div>
+    <div class="qi">
+      <div class="ql">4. O que tem na carteira hoje</div>
+      <div class="qs">"Você sabe, em linhas gerais, o que compõe essa carteira? Renda fixa, fundos, ações, previdência? Tem noção de como está distribuído?"</div>
+      <div class="qt">💡 Se ele não souber — ótimo gatilho para a fase de Problema.</div>
+      <textarea id="f_carteira" placeholder="RF, RV, FIIs, prev, estruturados, exterior..." oninput="p()"></textarea>
+    </div>
+    <div class="qi">
+      <div class="ql">5. Experiência anterior com assessor</div>
+      <div class="qs">"Você já trabalhou com um assessor de investimentos antes, ou essa é a primeira vez? Como foi essa experiência?"</div>
+      <div class="qt">💡 Experiências negativas revelam o que não quer repetir — escute sem defender o mercado.</div>
+      <div class="pr" id="exp"></div>
+      <textarea id="f_exp_obs" placeholder="O que aconteceu. O que valorizou ou o que frustrou." oninput="p()"></textarea>
+    </div>
+  </div>
+</div>
+
+<!-- PROBLEMA -->
+<div class="block" id="b2">
+  <div class="bh"><span class="tag t2">P — Problema</span><span class="bt">Dores e insatisfações</span><span class="tm">⏱ ~8 min</span></div>
+  <div class="bb">
+    <div class="tn">Transição → "Agora quero entender o que não está do jeito que você gostaria — o que falta na sua vida financeira hoje."</div>
+    <div class="qi">
+      <div class="ql">6. Principal insatisfação</div>
+      <div class="qs">"Pensando na sua situação atual — o que você diria que não está funcionando como deveria? O que te faz sentir que poderia ser melhor?"</div>
+      <div class="qt">💡 Não interrompa. A segunda frase costuma ser mais honesta que a primeira. Deixe o silêncio trabalhar.</div>
+      <textarea id="f_insat" placeholder="Anote com as palavras dele — sem traduzir ou interpretar." oninput="p()"></textarea>
+    </div>
+    <div class="qi">
+      <div class="ql">7. Clareza e transparência</div>
+      <div class="qs">"Você tem clareza do que tem hoje? Alguém já te sentou e explicou cada produto, por que ele está ali, qual o papel dele na sua carteira e o que esperar dele?"</div>
+      <div class="qt">💡 A falta de clareza é a dor real que a Araúna resolve.</div>
+      <textarea id="f_transparencia" placeholder="Ele entende o que tem? Sente que foi explicado? Questionou e não recebeu resposta?" oninput="p()"></textarea>
+    </div>
+    <div class="qi">
+      <div class="ql">8. Confiança na relação atual</div>
+      <div class="qs">"Você sente que tem alguém de confiança olhando pro seu patrimônio com o mesmo cuidado que você olharia? Alguém que te liga antes de um problema, não depois?"</div>
+      <div class="qt">💡 Essa pergunta separa quem tem assessor de quem tem vendedor.</div>
+      <textarea id="f_confianca" placeholder="Como descreve a relação de confiança com quem cuida do patrimônio hoje..." oninput="p()"></textarea>
+    </div>
+    <div class="qi">
+      <div class="ql">9. Dores específicas</div>
+      <div class="qs">"Além do que você me contou, algum desses pontos também ressoa com você?"</div>
+      <div class="pr" id="dores"></div>
+    </div>
+    <div class="qi">
+      <div class="ql">10. O que motivou essa conversa agora</div>
+      <div class="qs">"O que te fez querer ter essa conversa nesse momento? Aconteceu alguma coisa — mudança de vida, crescimento do patrimônio, algo que te deixou desconfortável?"</div>
+      <div class="qt">💡 Capture o gatilho com as palavras exatas. É esse contexto que dá urgência à proposta.</div>
+      <textarea id="f_gatilho" placeholder="Evento de vida, mudança profissional, herança, vencimento de aplicação..." oninput="p()"></textarea>
+    </div>
+  </div>
+</div>
+
+<!-- IMPLICAÇÃO -->
+<div class="block" id="b3">
+  <div class="bh"><span class="tag t3">I — Implicação</span><span class="bt">Consequências das dores</span><span class="tm">⏱ ~6 min</span></div>
+  <div class="bb">
+    <div class="tn">Transição → "Quero entender o impacto real do que você me contou — o que essa situação tem custado além do financeiro."</div>
+    <div class="qi">
+      <div class="ql">11. Impacto da falta de clareza e confiança</div>
+      <div class="qs">"Quando você não tem clareza total do que tem, ou não sente que tem alguém de confiança do lado — isso afeta como você dorme? Como você toma decisões? Você já deixou de fazer algo por falta de orientação segura?"</div>
+      <div class="qt">💡 Tranquilidade, segurança e clareza são o produto real que a Araúna entrega.</div>
+      <textarea id="f_impacto_conf" placeholder="Como a falta de clareza afeta a vida dele além do retorno..." oninput="p()"></textarea>
+    </div>
+    <div class="qi">
+      <div class="ql">12. Impacto nos objetivos de vida</div>
+      <div class="qs">"Se nada mudar nos próximos anos — você continuar sem essa clareza e esse suporte — onde você acha que vai estar em relação aos seus objetivos? A aposentadoria, a renda que quer construir, a proteção da família?"</div>
+      <div class="qt">💡 Deixe ele chegar à conclusão — não responda por ele. O silêncio aqui cria consciência real.</div>
+      <textarea id="f_impacto_obj" placeholder="O que disse sobre objetivos em risco..." oninput="p()"></textarea>
+    </div>
+    <div class="qi">
+      <div class="ql">13. Urgência percebida</div>
+      <div class="qs">"Você sente que isso é algo que precisa mudar logo, ou é mais uma coisa que está no radar para pensar com calma?"</div>
+      <div class="pr" id="urgencia"></div>
+      <textarea id="f_urgencia_obs" placeholder="O que disse sobre timing, obstáculos, quem mais decide..." oninput="p()"></textarea>
+    </div>
+  </div>
+</div>
+
+<!-- NECESSIDADE -->
+<div class="block" id="b4">
+  <div class="bh"><span class="tag t4">N — Necessidade</span><span class="bt">Visão de futuro & objetivos</span><span class="tm">⏱ ~8 min</span></div>
+  <div class="bb">
+    <div class="tn">Transição → "Agora me fala o que seria o ideal pra você — como você quer que sua vida financeira funcione."</div>
+    <div class="qi">
+      <div class="ql">14. Visão ideal em 12 meses</div>
+      <div class="qs">"Se daqui a um ano você olhasse para a sua situação financeira e dissesse 'agora está do jeito que eu quero' — como seria esse cenário? O que teria mudado?"</div>
+      <div class="qt">💡 Capture as palavras exatas. Essas palavras aparecem na proposta e no follow-up.</div>
+      <textarea id="f_ideal12" placeholder="O cenário ideal nas palavras dele — não nas suas." oninput="p()"></textarea>
+    </div>
+    <div class="qi">
+      <div class="ql">15. Objetivos de médio e longo prazo</div>
+      <div class="qs">"E olhando pra um horizonte maior — 5, 10 anos — o que você quer ter construído? Quais são os grandes objetivos financeiros da sua vida?"</div>
+      <div class="pr" id="obj"></div>
+      <textarea id="f_obj_obs" placeholder="Objetivos prioritários e prazos mencionados..." oninput="p()"></textarea>
+    </div>
+    <div class="qi">
+      <div class="ql">16. Horizonte e liquidez</div>
+      <div class="qs">"Você tem reserva de emergência separada? E esses recursos — precisaria de alguma parte nos próximos 12 meses, ou são de longo prazo?"</div>
+      <div class="r2">
+        <div class="qi"><div class="ql">Horizonte</div><div class="pr" id="horizonte"></div></div>
+        <div class="qi"><div class="ql">Reserva de liquidez</div><input type="text" id="f_liquidez" placeholder="Ex: 6 meses, não tem..." oninput="p()"></div>
+      </div>
+    </div>
+    <div class="qi">
+      <div class="ql">17. O que mais valoriza em um assessor</div>
+      <div class="qs">"O que você mais valoriza em um profissional que vai cuidar do seu patrimônio? O que faria você dizer 'esse é o parceiro certo pra mim'?"</div>
+      <div class="qt">💡 Essa resposta é o critério de decisão real. Use para posicionar a Araúna no que importa pra ele.</div>
+      <textarea id="f_valoriza" placeholder="Transparência, disponibilidade, técnica, relacionamento, proatividade..." oninput="p()"></textarea>
+    </div>
+    <div class="qi">
+      <div class="ql">18. Restrições ou preferências</div>
+      <div class="qs">"Tem alguma coisa que você não investe por princípio, ou contexto que eu deva saber antes de montar qualquer proposta?"</div>
+      <textarea id="f_restricao" placeholder="Setorial, religioso, PEP, empresa familiar, herdeiros..." oninput="p()"></textarea>
+    </div>
+  </div>
+</div>
+
+<!-- FECHAMENTO -->
+<div class="block" id="b5">
+  <div class="bh"><span class="tag t5">Fechamento</span><span class="bt">Compromisso & próximos passos</span><span class="tm">⏱ ~5 min</span></div>
+  <div class="bb">
+    <div class="tn">Transição → Resuma o que ouviu usando as palavras dele — antes de falar qualquer coisa sobre a Araúna ou produto.</div>
+    <div class="qi">
+      <div class="ql">Resumo — fale isso</div>
+      <div class="qs">"Deixa eu confirmar se entendi bem: você tem [patrimônio], hoje em [onde está], e o que mais te incomoda é [dor principal nas palavras dele]. O que você quer construir é [objetivo dele]. Está correto? Tem algo que eu deixei de fora?"</div>
+      <div class="ci"><input type="checkbox" id="ce1"><label for="ce1">Fiz o resumo usando as palavras dele — não as minhas</label></div>
+      <div class="ci"><input type="checkbox" id="ce2"><label for="ce2">Perguntei se estava correto antes de avançar</label></div>
+    </div>
+    <div class="qi">
+      <div class="ql">Abertura para a proposta</div>
+      <div class="qs">"Com base em tudo que você me contou, tenho uma visão clara do que faz sentido pra você. Antes de te mostrar como a Araúna aborda esses pontos — você tem alguma dúvida sobre como a gente trabalha ou sobre a parceria com o BTG?"</div>
+      <div class="ci"><input type="checkbox" id="ce3"><label for="ce3">Respondeu dúvidas sobre modelo, remuneração e estrutura BTG</label></div>
+    </div>
+    <div class="divhr"></div>
+    <div class="qi">
+      <div class="ql">Próximo passo</div>
+      <div class="qs">"Qual o próximo passo que faz sentido? Posso montar uma proposta de carteira personalizada e apresentar em [prazo]. O que funciona melhor pra você?"</div>
+      <div class="pr" id="prox"></div>
+      <div class="r2" style="margin-top:8px">
+        <input type="text" id="f_prazo" placeholder="Prazo / data combinada" oninput="p()">
+        <input type="text" id="f_volume" placeholder="Volume potencial (R$)" oninput="p()">
+      </div>
+    </div>
+    <div class="qi">
+      <div class="ql">Temperatura do lead</div>
+      <div class="pr" id="temp"></div>
+    </div>
+    <div class="qi">
+      <div class="ql">Observações do assessor</div>
+      <textarea id="f_obs" placeholder="Feeling, objeções latentes, cross-sell, quem mais decide, follow-up..." oninput="p()" style="min-height:90px"></textarea>
+    </div>
+    <div class="ci"><input type="checkbox" id="ce4"><label for="ce4">Saí com compromisso concreto — data e próximo passo definidos</label></div>
+    <div class="ci"><input type="checkbox" id="ce5"><label for="ce5">Não apresentei produto antes de terminar o diagnóstico completo</label></div>
+    <div class="ci"><input type="checkbox" id="ce6"><label for="ce6">A última coisa que o cliente ouviu foi sobre ele — não sobre a Araúna</label></div>
+  </div>
+</div>
+
+<button class="btn-gen" onclick="gen()">▶ Gerar relatório da reunião</button>
+<div class="out" id="out"></div>
+<div class="oa" id="oa" style="display:flex">
+  <button class="ba" onclick="cop()">⎘ Copiar texto</button>
+  <button class="ba" onclick="pri()">⎙ Imprimir / PDF</button>
+</div>
+</div>
+
+<script>
+// Build pills via JS to avoid any HTML escaping issues
+var PILLS = {
+  onde: ['Banco de varejo','XP / Rico','Outro BTG','Prev / seguradora','Imóveis','Exterior','Caixa / conta corrente'],
+  exp: ['Nunca teve','Teve — positivo','Teve — negativo','Teve — neutro'],
+  dores: ['Falta de transparência','Não entende a carteira','Sem atendimento real','Concentração excessiva','Rentabilidade abaixo do esperado','Sem planejamento tributário','Previdência inadequada','Sem planejamento sucessório','Decisões sem embasamento','Sem visão do patrimônio completo'],
+  urgencia: ['Alta — quer resolver logo','Média — comparando opções','Baixa — explorando'],
+  obj: ['Aposentadoria','Renda passiva','Compra de imóvel','Educação dos filhos','Sucessão / herança','Crescimento patrimonial','Proteção / segurança','Investir no exterior','Liquidez para negócios'],
+  horizonte: ['< 1 ano','1–3 anos','3–10 anos','10+ anos'],
+  prox: ['Proposta de carteira','2ª reunião diagnóstico','Abertura de conta BTG','Envio de material','TED parcial de teste','Aguardar retorno'],
+  temp: ['🔥 Quente','🌡 Morno','❄️ Frio']
+};
+var MULTI = ['onde','exp','dores','obj','prox'];
+
+Object.keys(PILLS).forEach(function(gid) {
+  var container = document.getElementById(gid);
+  if (!container) return;
+  PILLS[gid].forEach(function(label) {
+    var span = document.createElement('span');
+    span.className = 'pill';
+    span.textContent = label;
+    span.addEventListener('click', function() { tp(span, gid); });
+    container.appendChild(span);
+  });
+});
+
+var FS = ['f_nome','f_data','f_assessor','f_prof','f_patrim_total','f_carteira','f_gatilho','f_insat','f_transparencia','f_confianca','f_impacto_conf','f_impacto_obj','f_ideal12','f_valoriza','f_obs'];
+function p(){var n=FS.filter(function(id){var e=document.getElementById(id);return e&&e.value.trim().length>2}).length;var pc=Math.round(n/FS.length*100);document.getElementById('prog').style.width=pc+'%';document.getElementById('pct-lbl').textContent=pc+'% preenchido';}
+function tp(el,gid){if(MULTI.indexOf(gid)<0)document.querySelectorAll('#'+gid+' .pill').forEach(function(x){x.classList.remove('on');});el.classList.toggle('on');p();}
+function gp(gid){return Array.from(document.querySelectorAll('#'+gid+' .pill.on')).map(function(x){return x.textContent;}).join(', ')||'—';}
+function v(id){var e=document.getElementById(id);return e?e.value.trim()||'—':'—';}
+function s(id){document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});}
+function gen(){
+  var now=new Date();var r='';
+  r+='══════════════════════════════════════════\n  RELATÓRIO DE 1ª REUNIÃO\n  ARAÚNA INVESTIMENTOS | BTG PACTUAL\n══════════════════════════════════════════\n\n';
+  r+='Cliente   : '+v('f_nome')+'\nData      : '+v('f_data')+'     Formato: '+v('f_fmt')+'\nAssessor  : '+v('f_assessor')+'\n\n';
+  r+='──────────────────────────────────────────\nSITUAÇÃO ATUAL\n──────────────────────────────────────────\n';
+  r+='Profissão / renda    : '+v('f_prof')+'\nPatrimônio total     : '+v('f_patrim_total')+'\nAtivos líquidos      : '+v('f_patrim_liq')+'\nCustódia atual       : '+gp('onde')+(v('f_onde_obs')!=='—'?' · '+v('f_onde_obs'):'')+'\nComposição carteira  : '+v('f_carteira')+'\nExp. com assessor    : '+gp('exp')+(v('f_exp_obs')!=='—'?' · '+v('f_exp_obs'):'')+'\n\n';
+  r+='──────────────────────────────────────────\nDORES & PROBLEMAS\n──────────────────────────────────────────\n';
+  r+='Principal insatisfação : '+v('f_insat')+'\nClareza / transparência: '+v('f_transparencia')+'\nConfiança rel. atual   : '+v('f_confianca')+'\nGatilho desta conversa : '+v('f_gatilho')+'\nDores mapeadas         : '+gp('dores')+'\n\n';
+  r+='──────────────────────────────────────────\nIMPLICAÇÕES\n──────────────────────────────────────────\n';
+  r+='Impacto (clareza/conf.): '+v('f_impacto_conf')+'\nImpacto nos objetivos  : '+v('f_impacto_obj')+'\nUrgência               : '+gp('urgencia')+(v('f_urgencia_obs')!=='—'?' · '+v('f_urgencia_obs'):'')+'\n\n';
+  r+='──────────────────────────────────────────\nOBJETIVOS & VISÃO DE FUTURO\n──────────────────────────────────────────\n';
+  r+='Ideal em 12 meses    : '+v('f_ideal12')+'\nObjetivos declarados : '+gp('obj')+(v('f_obj_obs')!=='—'?' · '+v('f_obj_obs'):'')+'\nHorizonte            : '+gp('horizonte')+'\nReserva de liquidez  : '+v('f_liquidez')+'\nO que mais valoriza  : '+v('f_valoriza')+'\nRestrições           : '+v('f_restricao')+'\n\n';
+  r+='──────────────────────────────────────────\nPRÓXIMOS PASSOS\n──────────────────────────────────────────\n';
+  r+='Próximo passo    : '+gp('prox')+'\nPrazo / data     : '+v('f_prazo')+'\nVolume potencial : '+v('f_volume')+'\nTemperatura      : '+gp('temp')+'\n\n';
+  r+='──────────────────────────────────────────\nOBSERVAÇÕES DO ASSESSOR\n──────────────────────────────────────────\n';
+  r+=v('f_obs')+'\n\n══════════════════════════════════════════\nGerado em: '+now.toLocaleString('pt-BR')+' · Araúna Investimentos\n';
+  var box=document.getElementById('out');box.textContent=r;box.style.display='block';
+  document.getElementById('oa').style.display='flex';
+  box.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function cop(){navigator.clipboard.writeText(document.getElementById('out').textContent).then(function(){var b=document.querySelectorAll('.ba')[0];var o=b.textContent;b.textContent='✓ Copiado!';setTimeout(function(){b.textContent=o;},2000);});}
+function pri(){
+  var nome=document.getElementById('f_nome').value||'Cliente';
+  var assessor=document.getElementById('f_assessor').value||'';
+  var data=document.getElementById('f_data').value||'';
+  var c=document.getElementById('out').textContent;
+  var doc=new jspdf.jsPDF({orientation:'p',unit:'mm',format:'a4'});
+  var margin=18;
+  var pageW=210;
+  var usableW=pageW-margin*2;
+  var y=margin;
+  // Header bar
+  doc.setFillColor(19,41,28);
+  doc.rect(0,0,210,18,'F');
+  doc.setTextColor(116,211,80);
+  doc.setFontSize(11);
+  doc.setFont('helvetica','bold');
+  doc.text('ARAUNA INVESTIMENTOS  |  BTG PACTUAL',margin,12);
+  doc.setTextColor(138,158,130);
+  doc.setFontSize(8);
+  doc.setFont('helvetica','normal');
+  doc.text('Roteiro 1a Reuniao',pageW-margin,12,{align:'right'});
+  y=26;
+  // Title
+  doc.setTextColor(30,30,30);
+  doc.setFontSize(14);
+  doc.setFont('helvetica','bold');
+  doc.text('Relatorio de 1a Reuniao',margin,y);
+  y+=7;
+  doc.setFontSize(9);
+  doc.setFont('helvetica','normal');
+  doc.setTextColor(80,80,80);
+  doc.text('Cliente: '+nome+'   |   Assessor: '+assessor+'   |   Data: '+data, margin, y);
+  y+=8;
+  doc.setDrawColor(116,211,80);
+  doc.setLineWidth(0.4);
+  doc.line(margin,y,pageW-margin,y);
+  y+=6;
+  // Body text
+  doc.setTextColor(30,30,30);
+  doc.setFontSize(8.5);
+  doc.setFont('courier','normal');
+  var lines=doc.splitTextToSize(c, usableW);
+  lines.forEach(function(line){
+    if(y>275){doc.addPage();y=margin;
+      doc.setFillColor(19,41,28);doc.rect(0,0,210,10,'F');y=16;
+    }
+    // Section headers
+    if(line.indexOf('────')===0||line.indexOf('════')===0){
+      doc.setDrawColor(200,200,200);doc.setLineWidth(0.2);
+      doc.line(margin,y,pageW-margin,y);y+=3;return;
+    }
+    if(line.trim()===''){ y+=2;return; }
+    var isSectionTitle=(line===line.toUpperCase()&&line.trim().length>3&&line.trim().indexOf(' ')>0);
+    if(isSectionTitle){
+      doc.setFont('helvetica','bold');doc.setFontSize(8);
+      doc.setTextColor(19,80,40);
+      doc.text(line,margin,y);
+      doc.setFont('courier','normal');doc.setFontSize(8.5);doc.setTextColor(30,30,30);
+    } else {
+      doc.text(line,margin,y);
+    }
+    y+=4.2;
+  });
+  // Footer
+  var pageCount=doc.internal.getNumberOfPages();
+  for(var i=1;i<=pageCount;i++){
+    doc.setPage(i);
+    doc.setFontSize(7);doc.setTextColor(160,160,160);
+    doc.text('Arauna Investimentos | BTG Pactual  —  Pagina '+i+' de '+pageCount,pageW/2,290,{align:'center'});
+  }
+  var filename='Reuniao_'+nome.replace(/\s+/g,'_')+'_'+data.replace(/\//g,'-')+'.pdf';
+  doc.save(filename);
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</body>
+</html>
